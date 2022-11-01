@@ -1,0 +1,2 @@
+- El contenido que seria de la carpeta **FrontEnd** se encuentra en la carpeta **Vistas**.
+- El contenido que seria de la carpeta **BackEnd** se encuantra en las carpetas **Controllers** y **Modelos**.
