@@ -1,0 +1,3 @@
+* En el formulario de la pagina principal (Index.html), se agrego funcionalidad con JavaScript. Lo cual produce un mensaje de alerta en caso de que el usuario no ingrese Titulo ni Descripción del Proyecto. 
+
+* En los formularios de registro de loggin.html y registrarse.html la funcionalidad se agrego mediante el atributo "required" y minlength="8"(Longitud no menor de 8 caracteres) para la contraseña
